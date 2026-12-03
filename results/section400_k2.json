@@ -1,0 +1,1584 @@
+{
+ "summary": {
+  "config": "section400_k2",
+  "name": "section400_k2",
+  "chunking": "section",
+  "chunk_words": 400,
+  "overlap_words": 50,
+  "embed_dim": 768,
+  "top_k": 2,
+  "retrieval": "dense",
+  "n": 57,
+  "correctness": 4.46,
+  "citation": 4.44,
+  "conciseness": 4.68,
+  "overall": 87.4,
+  "pct_correct_ge4": 86.0,
+  "avg_latency_s": 1.53,
+  "p95_latency_s": 2.56,
+  "avg_prompt_tokens": 861,
+  "query_cost_per_100q": 0.0112,
+  "judge_cost_total": 0.0179,
+  "n_chunks": 121,
+  "index_embed_cost": 0.00594
+ },
+ "rows": [
+  {
+   "n": 1,
+   "question": "How much written notice must a staff member on probation give when resigning, and how does that differ from a confirmed staff member?",
+   "expected": "A staff member on probation must give one week's written notice; a confirmed staff member must give four weeks' written notice (the CEO may accept shorter notice). (Section 10.1)",
+   "answer": "The provided manual passages do not state the amount of written notice a staff member on probation must give when resigning, nor do they state the notice period for a confirmed staff member. They only state that a Manager may end a probationary employee's employment by giving seven (7) days' written notice of non-confirmation or payment in lieu of notice (Section 3.6.3).",
+   "gen_seconds": 0.9926121234893799,
+   "gen_in": 679,
+   "gen_out": 78,
+   "gen_cost": 9.910000000000001e-05,
+   "correctness": 1,
+   "citation": 1,
+   "conciseness": 3,
+   "justification": "The response incorrectly claims the manual does not state the required notice period for staff resigning, missing the one-week notice for probationary staff and four-weeks notice for confirmed staff. Consequently, it fails to cite Section 10.1.",
+   "overall": 10.0,
+   "judge_seconds": 23.5191171169281,
+   "judge_cost": 0.00033580000000000003,
+   "retrieve_seconds": 1.5650355815887451,
+   "latency": 2.557647705078125,
+   "sections_retrieved": [
+    "3.6",
+    "3.6.1",
+    "3.6.3"
+   ],
+   "pages_retrieved": [
+    21
+   ]
+  },
+  {
+   "n": 2,
+   "question": "How many days' written notice must be given when a probationary employee is not confirmed in their appointment?",
+   "expected": "Seven (7) days' written notice of non-confirmation, or payment in lieu of notice. (Section 3.6.3) Note: this is different from the 1-week resignation notice, the 1-month termination notice for performance/redundancy, and the 4-week resignation notice for confirmed staff.",
+   "answer": "A probationary employee not confirmed in their appointment must be given seven (7) days\u2019 written notice of non-confirmation or payment in lieu of notice (Section 3.6.3).",
+   "gen_seconds": 0.8044359683990479,
+   "gen_in": 684,
+   "gen_out": 38,
+   "gen_cost": 8.360000000000001e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is accurate, direct, and includes the correct citation (Section 3.6.3).",
+   "overall": 100.0,
+   "judge_seconds": 1.3000226020812988,
+   "judge_cost": 0.0002629,
+   "retrieve_seconds": 1.59092116355896,
+   "latency": 2.395357131958008,
+   "sections_retrieved": [
+    "3.6.2",
+    "3.6.3"
+   ],
+   "pages_retrieved": [
+    21
+   ]
+  },
+  {
+   "n": 3,
+   "question": "What is the probation period for a staff member hired on a 10-month fixed-term contract?",
+   "expected": "The manual only states a six-month probation for staff whose contracts exceed 12 months (extendable by up to six months with the staff member's agreement). It does not specify a probation period for contracts of 12 months or less. (Section 3.6.1)",
+   "answer": "The manual does not state the probation period for a 10-month contract, as it only specifies that the probationary period is six months for all staff contracts exceeding 12 months (Section 3.6.1). Therefore, your question contains an edge case/false premise regarding a contract length under 12 months.",
+   "gen_seconds": 0.7564523220062256,
+   "gen_in": 581,
+   "gen_out": 67,
+   "gen_cost": 8.49e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately identifies that the policy manual only defines probation periods for contracts exceeding 12 months, correctly citing Section 3.6.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.6359279155731201,
+   "judge_cost": 0.0002923,
+   "retrieve_seconds": 1.6438090801239014,
+   "latency": 2.400261402130127,
+   "sections_retrieved": [
+    "3.6",
+    "3.6.1",
+    "3.6.2"
+   ],
+   "pages_retrieved": [
+    21
+   ]
+  },
+  {
+   "n": 4,
+   "question": "A full-time employee joins GESCI on 1 July. How many days of annual leave will they accrue for that calendar year?",
+   "expected": "About 12 days. The standard entitlement is 24 days per year, and for service of less than one year leave accrues at 2 days per month (July to December = 6 months x 2 days). (Section 5.2.1)",
+   "answer": "For service of less than one year, annual leave is calculated in proportion to length of service and accrues at the rate of 2 days per month (Section 5.2.1). Therefore, an employee joining on 1 July (6 months of service) will accrue 12 days of annual leave for that calendar year (Section 5.2.1).",
+   "gen_seconds": 0.9608423709869385,
+   "gen_in": 802,
+   "gen_out": 76,
+   "gen_cost": 0.0001106,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response provides the accurate number of accrued leave days (12 days) based on 6 months of service at 2 days per month, and correctly cites Section 5.2.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.688927173614502,
+   "judge_cost": 0.00032030000000000003,
+   "retrieve_seconds": 2.268249273300171,
+   "latency": 3.2290916442871094,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.2.3",
+    "5.2.4"
+   ],
+   "pages_retrieved": [
+    32,
+    33
+   ]
+  },
+  {
+   "n": 5,
+   "question": "Can unused annual leave be carried forward to the next year? If so, how many days and by when must they be used?",
+   "expected": "Generally no (leave should be taken during the year and not accumulated or carried forward). However, with the CEO's consent a staff member may carry forward up to 5 days beyond 31 December, and any approved days must be taken by 30 June of the following year. (Sections 5.2.4 and 5.2.7)",
+   "answer": "Yes, staff members may carry forward a maximum of 5 days of their annual leave entitlement beyond December 31st with the CEO's consent, and these approved days must be used by June 30th of the following year (Sections 5.2.6, 5.2.7).",
+   "gen_seconds": 0.6157979965209961,
+   "gen_in": 627,
+   "gen_out": 64,
+   "gen_cost": 8.83e-05,
+   "correctness": 4,
+   "citation": 3,
+   "conciseness": 5,
+   "justification": "The response correctly identifies the conditions, 5-day limit, and June 30th deadline, though it misses stating the general rule that leave cannot usually be carried forward. It incorrectly cites Section 5.2.6 instead of Section 5.2.4 alongside 5.2.7.",
+   "overall": 72.5,
+   "judge_seconds": 1.2166962623596191,
+   "judge_cost": 0.0003796,
+   "retrieve_seconds": 0.6488780975341797,
+   "latency": 1.2646760940551758,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.2.6",
+    "5.2.7"
+   ],
+   "pages_retrieved": [
+    32,
+    34
+   ]
+  },
+  {
+   "n": 6,
+   "question": "If a staff member's annual leave is divided into several parts, what is the minimum length of the longest part?",
+   "expected": "At least one part must be 14 uninterrupted working days, unless GESCI and the staff member agree otherwise and subject to the length of service entitling them to it. The staff member must also consent to the division in writing. (Section 5.2.4)",
+   "answer": "The manual does not state a minimum length specifically for the \"longest part.\" However, it states that unless agreed otherwise, one of the agreed-upon parts must be at least 14 uninterrupted working days (Section 5.2.4).",
+   "gen_seconds": 0.5985009670257568,
+   "gen_in": 799,
+   "gen_out": 50,
+   "gen_cost": 9.99e-05,
+   "correctness": 4,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies the 14 uninterrupted working days requirement and cites Section 5.2.4, though it slightly overcomplicates whether 14 days constitutes the 'longest part' and omits the requirement for written consent.",
+   "overall": 87.5,
+   "judge_seconds": 1.5435969829559326,
+   "judge_cost": 0.00033160000000000004,
+   "retrieve_seconds": 0.6495773792266846,
+   "latency": 1.2480783462524414,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.2.3",
+    "5.2.4"
+   ],
+   "pages_retrieved": [
+    32,
+    33
+   ]
+  },
+  {
+   "n": 7,
+   "question": "Which days are GESCI offices closed over Easter, and why does it span more than one day?",
+   "expected": "Offices are closed from Thursday to Monday inclusive: the Thursday before Easter is a Company Holiday (1 working day), and the rest are public holidays. (Section 5.2.2)",
+   "answer": "Over Easter, GESCI offices are closed for 1 working day at the Easter weekend (the Thursday before Easter) plus public holidays, which means the offices are closed from Thursday to Monday inclusive (Section 5.2.2). The manual does not explicitly state the \"why\" behind the duration, other than noting that it consists of the designated Easter working day combined with public holidays (Section 5.2.2).",
+   "gen_seconds": 0.753507137298584,
+   "gen_in": 764,
+   "gen_out": 86,
+   "gen_cost": 0.00011080000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 4,
+   "justification": "The response accurately answers both parts of the question, providing the correct date range (Thursday to Monday) and explaining the breakdown of the Thursday Company Holiday and public holidays as detailed in Section 5.2.2.",
+   "overall": 95.0,
+   "judge_seconds": 1.452592134475708,
+   "judge_cost": 0.0003233,
+   "retrieve_seconds": 0.6321799755096436,
+   "latency": 1.3856871128082275,
+   "sections_retrieved": [
+    "5.2.2",
+    "5.2.3",
+    "5.2.4"
+   ],
+   "pages_retrieved": [
+    33
+   ]
+  },
+  {
+   "n": 8,
+   "question": "When do the GESCI offices close for Christmas and when do they reopen? Can Company Holidays be added to annual leave or carried forward?",
+   "expected": "Offices close from the evening of 23 December (December 24 to January 1) and reopen on the first working day following the new year. Company Holidays cannot be carried forward and cannot be added to the annual leave entitlement. (Section 5.2.2)",
+   "answer": "For Christmas, GESCI offices close from the evening of December 23rd until the first working day of January (December 24th to January 1st), and they reopen on the first working day following the new year in January (Section 5.2.2). Company Holidays cannot be carried forward and cannot be added to the annual leave entitlement (Section 5.2.2).",
+   "gen_seconds": 0.5425369739532471,
+   "gen_in": 715,
+   "gen_out": 82,
+   "gen_cost": 0.00010430000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, matching all facts, conditions, and the exact section citation (Section 5.2.2) from the expected answer.",
+   "overall": 100.0,
+   "judge_seconds": 1.4315884113311768,
+   "judge_cost": 0.0003099,
+   "retrieve_seconds": 0.6489253044128418,
+   "latency": 1.1914622783660889,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.2.2"
+   ],
+   "pages_retrieved": [
+    32,
+    33
+   ]
+  },
+  {
+   "n": 9,
+   "question": "What is the maximum amount of sick leave a staff member can receive, and how is it split between full and half pay?",
+   "expected": "A maximum of three months on full pay and three months on half pay regardless of length of service. The accrual rate is two working days per month (one full pay, one half pay), with a minimum of 7 days at full pay and 7 days at half pay. (Section 5.3.2)",
+   "answer": "A staff member is entitled to a maximum of three months on full pay and three months on half pay, regardless of their length of service (Section 5.3.2).",
+   "gen_seconds": 0.5814058780670166,
+   "gen_in": 979,
+   "gen_out": 36,
+   "gen_cost": 0.0001123,
+   "correctness": 3,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies the maximum sick leave of three months full pay and three months half pay, citing Section 5.3.2. However, it completely omits the second part of the expected answer detailing how sick leave accrues per month and the minimum entitlement.",
+   "overall": 75.0,
+   "judge_seconds": 1.6488263607025146,
+   "judge_cost": 0.0003457,
+   "retrieve_seconds": 0.6662671566009521,
+   "latency": 1.2476730346679688,
+   "sections_retrieved": [
+    "10",
+    "5.3",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "pages_retrieved": [
+    35,
+    71
+   ]
+  },
+  {
+   "n": 10,
+   "question": "Does an employee need a medical certificate if they are sick for four consecutive working days? How much uncertified sick leave is allowed per year?",
+   "expected": "Yes. Sick leave in excess of three consecutive working days requires a certificate from a registered medical practitioner; otherwise the absence is treated as unauthorized. Uncertified sick leave is limited to a total of seven working days per annual cycle (starting 1 January), no more than three consecutive days at a time. (Section 5.3.2)",
+   "answer": "Yes, a staff member taking sick leave in excess of three consecutive working days is required to produce a certificate of incapacity from a duly registered medical practitioner (Section 5.3.2). Additionally, staff members are allowed a total of up to seven working days of uncertified sick leave in an annual cycle starting January 1st, provided no more than three consecutive days are taken at a time (Section 5.3.2).",
+   "gen_seconds": 0.692432165145874,
+   "gen_in": 1212,
+   "gen_out": 88,
+   "gen_cost": 0.0001564,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the prompt with all necessary details and correctly cites Section 5.3.2.",
+   "overall": 100.0,
+   "judge_seconds": 1.137319803237915,
+   "judge_cost": 0.0002881,
+   "retrieve_seconds": 0.6677417755126953,
+   "latency": 1.3601739406585693,
+   "sections_retrieved": [
+    "5.3",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "pages_retrieved": [
+    35
+   ]
+  },
+  {
+   "n": 11,
+   "question": "Is a staff member who has worked at GESCI for only six weeks entitled to sick leave?",
+   "expected": "No. Sick leave entitlement applies only once the staff member has completed at least two consecutive months of service. (Section 5.3.2)",
+   "answer": "No, a staff member who has worked for only six weeks is not entitled to sick leave because sick leave is provided subject to the staff member having completed at least two consecutive months of service (Section 5.3.2).",
+   "gen_seconds": 0.7227723598480225,
+   "gen_in": 974,
+   "gen_out": 46,
+   "gen_cost": 0.00011580000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is accurate, directly answers the question with the correct conditions, and cites Section 5.3.2 precisely as expected.",
+   "overall": 100.0,
+   "judge_seconds": 1.26637601852417,
+   "judge_cost": 0.0002686,
+   "retrieve_seconds": 0.632760763168335,
+   "latency": 1.3555331230163574,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.3",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "pages_retrieved": [
+    32,
+    35
+   ]
+  },
+  {
+   "n": 12,
+   "question": "What is the total maternity leave a staff member can take, including any unpaid extension, and what is the minimum post-delivery portion?",
+   "expected": "Sixteen (16) weeks of fully paid maternity leave (pre-delivery leave starts six weeks before the expected birth date, may be shortened to two weeks; post-delivery leave is the balance with a minimum of ten weeks). A written request for additional unpaid leave of up to 16 weeks may be granted at the CEO's discretion, so the maximum is 32 weeks (16 paid + up to 16 unpaid). (Section 5.3.3)",
+   "answer": "A female staff member is entitled to a total paid maternity leave of sixteen (16) weeks, and may request an additional period of unpaid leave not to exceed 16 weeks, making a combined total of up to 32 weeks (Section 5.3.3). The minimum post-delivery portion of the maternity leave is ten (10) weeks (Section 5.3.3).",
+   "gen_seconds": 0.7445921897888184,
+   "gen_in": 786,
+   "gen_out": 83,
+   "gen_cost": 0.00011180000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing the total maternity leave including unpaid extension (up to 32 weeks) and the minimum post-delivery portion (10 weeks), citing Section 5.3.3 correctly.",
+   "overall": 100.0,
+   "judge_seconds": 1.4893255233764648,
+   "judge_cost": 0.00035529999999999996,
+   "retrieve_seconds": 0.9369194507598877,
+   "latency": 1.681511640548706,
+   "sections_retrieved": [
+    "5.3.3",
+    "5.3.5"
+   ],
+   "pages_retrieved": [
+    37,
+    38
+   ]
+  },
+  {
+   "n": 13,
+   "question": "During maternity leave, does annual leave continue to accrue and can sick leave be taken?",
+   "expected": "Annual leave continues to accrue during maternity leave, and sick leave shall not normally be granted during maternity leave. (Section 5.3.3)",
+   "answer": "Annual leave shall accrue during the period of maternity leave, but sick leave shall not normally be granted during maternity leave (Section 5.3.3).",
+   "gen_seconds": 1.5620677471160889,
+   "gen_in": 1151,
+   "gen_out": 31,
+   "gen_cost": 0.0001275,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, matches the expected details completely, and correctly cites Section 5.3.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.24741792678833,
+   "judge_cost": 0.0002635,
+   "retrieve_seconds": 0.6836910247802734,
+   "latency": 2.2457587718963623,
+   "sections_retrieved": [
+    "5.3",
+    "5.3.1",
+    "5.3.2",
+    "5.3.3"
+   ],
+   "pages_retrieved": [
+    35,
+    37
+   ]
+  },
+  {
+   "n": 14,
+   "question": "How long is paternity leave and within what period must it be taken?",
+   "expected": "Two weeks with full pay, which may be taken continuously or in separate periods, but must be completed within the year following the birth of the child (and within the contract duration for fixed-term staff). (Section 5.3.3)",
+   "answer": "Paternity leave is granted for a duration of two weeks with full pay, and it must be taken either continuously or in separate periods during the year following the birth of the child (provided it is completed within that year and within the duration of the contract if on a fixed-term appointment) (Section 5.3.3).",
+   "gen_seconds": 0.6600947380065918,
+   "gen_in": 912,
+   "gen_out": 67,
+   "gen_cost": 0.000118,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately and fully answers the question including all conditions, and correctly cites Section 5.3.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.3580262660980225,
+   "judge_cost": 0.0002694,
+   "retrieve_seconds": 0.6205599308013916,
+   "latency": 1.2806546688079834,
+   "sections_retrieved": [
+    "5.2",
+    "5.2.1",
+    "5.3.3"
+   ],
+   "pages_retrieved": [
+    32,
+    37
+   ]
+  },
+  {
+   "n": 15,
+   "question": "A staff member's sister dies. Are they eligible for the cash grant for death of an immediate family member, and can they get compassionate leave?",
+   "expected": "They are not eligible for the cash grant: 'immediate family member' covers only one spouse/domestic partner, children or parents. They may, however, be granted up to 5 days' compassionate leave by the CEO, as 'close members of the family' include brothers and sisters. The grant is USD 1,000 per event up to two events a year, after successful probation. (Sections 4.4.5 and 5.3.1)",
+   "answer": "A sister is not considered an \"immediate family member\" for the cash grant, which is limited to a spouse or domestic partner, children, or parents (Section 4.4.5). However, a sister is included as a \"close member of the family\" for compassionate leave, for which the CEO may grant up to a maximum of 5 days annually (Section 5.3.1).",
+   "gen_seconds": 0.6838927268981934,
+   "gen_in": 1069,
+   "gen_out": 82,
+   "gen_cost": 0.0001397,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing correct details regarding immediate vs. close family definitions and citing Sections 4.4.5 and 5.3.1 precisely.",
+   "overall": 100.0,
+   "judge_seconds": 1.1921038627624512,
+   "judge_cost": 0.00033029999999999995,
+   "retrieve_seconds": 0.6592798233032227,
+   "latency": 1.343172550201416,
+   "sections_retrieved": [
+    "4.4.5",
+    "4.4.6",
+    "5.3",
+    "5.3.1",
+    "5.3.2"
+   ],
+   "pages_retrieved": [
+    30,
+    35
+   ]
+  },
+  {
+   "n": 16,
+   "question": "What is the maximum duration of special leave without pay compared to leave of absence for external service?",
+   "expected": "Special leave without pay may not exceed 6 months (granted by the CEO for study, research, extended illness or other important reasons). Leave of absence for external service (to work for another employer) is for not more than 1 year. In both cases, service credits for sick/annual leave and home visit do not accrue during periods exceeding one month. (Section 5.3.5)",
+   "answer": "Special leave without pay may not be granted for more than 6 months (Section 5.3.5), whereas leave of absence for external service may be granted for a period of not more than 1 year (Section 5.3.5).",
+   "gen_seconds": 0.5082776546478271,
+   "gen_in": 534,
+   "gen_out": 52,
+   "gen_cost": 7.42e-05,
+   "correctness": 4,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies both maximum durations (6 months vs 1 year) and cites Section 5.3.5. It omits the extra detail about service credit accrual, but directly answers the main comparison asked in the question.",
+   "overall": 87.5,
+   "judge_seconds": 1.5268354415893555,
+   "judge_cost": 0.0003382,
+   "retrieve_seconds": 0.6436116695404053,
+   "latency": 1.1518893241882324,
+   "sections_retrieved": [
+    "5.3.5"
+   ],
+   "pages_retrieved": [
+    38
+   ]
+  },
+  {
+   "n": 17,
+   "question": "How many children are covered under GESCI's health insurance scheme, and does the Death and Disability scheme also cover dependants?",
+   "expected": "Health insurance covers the staff member, their spouse and up to four eligible children (up to age 18, extendable for full-time unmarried students at a recognized third-level institution). The Death and Disability scheme covers the staff member alone, with compensation to beneficiaries up to 8 times annual salary regardless of cause of death. (Sections 4.4.2 and 4.4.3)",
+   "answer": "GESCI's health insurance scheme covers up to four eligible children up to the age of 18 years, with possible extension beyond 18 for full-time unmarried students in a recognized third-level academic institution (Section 4.4.2). The Death and Disability scheme covers the staff member alone, as GESCI covers the cost of death and disability insurance for the staff member exclusively (Section 4.4.3).",
+   "gen_seconds": 0.6508724689483643,
+   "gen_in": 922,
+   "gen_out": 89,
+   "gen_cost": 0.00012780000000000002,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing the correct limit for covered children and clarifying that the Death and Disability scheme covers the staff member alone. It also correctly cites Sections 4.4.2 and 4.4.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.5065736770629883,
+   "judge_cost": 0.000357,
+   "retrieve_seconds": 0.628523588180542,
+   "latency": 1.2793960571289062,
+   "sections_retrieved": [
+    "4.4.2",
+    "4.4.3"
+   ],
+   "pages_retrieved": [
+    28
+   ]
+  },
+  {
+   "n": 18,
+   "question": "Does GESCI run a pension scheme? What does it provide in its place and under what condition?",
+   "expected": "No, GESCI does not currently run a pension scheme. Instead it pays a pension contribution allowance equal to 10% of basic salary after successful completion of probation, paid monthly in arrears, provided the staff member shows proof of contribution to a registered pension scheme or SACCO. (Section 4.4.1)",
+   "answer": "At the moment, GESCI does not run a Pension Scheme (Section 4.4.1). In its place, GESCI provides a pension contribution allowance equal to 10% of the staff member's basic salary once the probation period is successfully completed, provided the staff member provides proof of contribution to a registered pension scheme or SACCO (Section 4.4.1).",
+   "gen_seconds": 0.6083235740661621,
+   "gen_in": 904,
+   "gen_out": 79,
+   "gen_cost": 0.000122,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is accurate, complete, direct, and includes the correct section citation from the HR manual.",
+   "overall": 100.0,
+   "judge_seconds": 1.1575610637664795,
+   "judge_cost": 0.00027179999999999994,
+   "retrieve_seconds": 0.6912469863891602,
+   "latency": 1.2995705604553223,
+   "sections_retrieved": [
+    "4.4",
+    "4.4.3"
+   ],
+   "pages_retrieved": [
+    27,
+    28
+   ]
+  },
+  {
+   "n": 19,
+   "question": "What are the maximum household goods weight allowances for a full removal for staff with and without dependents?",
+   "expected": "Without dependents: 4,890 kg (1,080 cubic feet). With dependents: 8,150 kg (1,800 cubic feet). Applies to eligible staff with a contract of more than 1 year (or assignment of more than 1 year). (Section 4.4.4)",
+   "answer": "Eligible staff members without dependents are allowed up to 4,890 kg (1,080 cubic feet), and staff members with dependents are allowed up to 8,150 kg (1,800 cubic feet) (Section 4.4.4).",
+   "gen_seconds": 0.6597042083740234,
+   "gen_in": 878,
+   "gen_out": 60,
+   "gen_cost": 0.00011180000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately states the weight allowances for staff with and without dependents and cites Section 4.4.4 correctly.",
+   "overall": 100.0,
+   "judge_seconds": 1.2319064140319824,
+   "judge_cost": 0.000277,
+   "retrieve_seconds": 0.7173500061035156,
+   "latency": 1.377054214477539,
+   "sections_retrieved": [
+    "4.4.4"
+   ],
+   "pages_retrieved": [
+    29,
+    30
+   ]
+  },
+  {
+   "n": 20,
+   "question": "An internationally recruited staff member has lived in Nairobi for three years before being appointed. Are they eligible for relocation benefits on recruitment?",
+   "expected": "No. If the staff member has lived in the duty station area for two years or more prior to appointment, they are not eligible for relocation benefits. (Section 4.4.4)",
+   "answer": "No, a staff member who has lived in the duty station area for a period of two years or more prior to appointment is not eligible to receive relocation benefits (Section 4.4.4).",
+   "gen_seconds": 0.597459077835083,
+   "gen_in": 884,
+   "gen_out": 40,
+   "gen_cost": 0.0001044,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers the question based on the policy and includes the correct citation (Section 4.4.4) concisely.",
+   "overall": 100.0,
+   "judge_seconds": 1.7070844173431396,
+   "judge_cost": 0.00026880000000000003,
+   "retrieve_seconds": 0.6393613815307617,
+   "latency": 1.2368204593658447,
+   "sections_retrieved": [
+    "4.4.4"
+   ],
+   "pages_retrieved": [
+    29,
+    30
+   ]
+  },
+  {
+   "n": 21,
+   "question": "What is the maximum salary advance a staff member can receive upon change of duty station, and how does this differ from the advance on separation?",
+   "expected": "On change of official duty station, the advance may not exceed 50 per cent of one month's salary. On separation from service, the advance may not exceed 80 per cent of the estimated final net payments due. In general, an advance cannot exceed one month's net earnings and is recovered from the next salary. (Section 4.3.1)",
+   "answer": "Upon a change of official duty station, a salary advance cannot exceed 50 percent of the staff member's one month's salary (Section 4.3.1). In contrast, upon separation from service where final settlement cannot be made at departure, the advance cannot exceed 80 percent of the estimated final net payments due (Section 4.3.1).",
+   "gen_seconds": 0.6794204711914062,
+   "gen_in": 692,
+   "gen_out": 77,
+   "gen_cost": 0.0001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately provides both limits for salary advances (50% of one month's salary for change of duty station and 80% of estimated final net payments for separation) and correctly cites Section 4.3.1 for both.",
+   "overall": 100.0,
+   "judge_seconds": 1.6509358882904053,
+   "judge_cost": 0.0003522,
+   "retrieve_seconds": 0.6715717315673828,
+   "latency": 1.350992202758789,
+   "sections_retrieved": [
+    "4.3.1",
+    "4.4.4"
+   ],
+   "pages_retrieved": [
+    24,
+    30
+   ]
+  },
+  {
+   "n": 22,
+   "question": "What is the maximum salary point payable under a Temporary Responsibility Allowance when an employee takes on higher-grade duties while keeping their full existing responsibilities?",
+   "expected": "In exceptional circumstances the employee may be paid additional increments above the lowest point of the higher scale, with the maximum being the fourth point of the scale for the higher grade. (Section 4.3.2)",
+   "answer": "When an employee takes on higher-grade duties while retaining their full existing responsibilities in exceptional circumstances, the maximum salary to be paid will be the fourth point of the scale for the higher grade (Section 4.3.2).",
+   "gen_seconds": 0.5438780784606934,
+   "gen_in": 1176,
+   "gen_out": 47,
+   "gen_cost": 0.0001364,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately states that the maximum salary payable is the fourth point of the scale for the higher grade and cites the correct section (Section 4.3.2).",
+   "overall": 100.0,
+   "judge_seconds": 1.3135178089141846,
+   "judge_cost": 0.00029330000000000003,
+   "retrieve_seconds": 1.2656776905059814,
+   "latency": 1.8095557689666748,
+   "sections_retrieved": [
+    "4.3.2"
+   ],
+   "pages_retrieved": [
+    26
+   ]
+  },
+  {
+   "n": 23,
+   "question": "What conditions must be met for an acting-up allowance to be payable, how long can acting-up last, and what is the pay?",
+   "expected": "The employee must take on 100% of the duties and responsibilities of a higher-graded post for at least 4 weeks. Acting-up should not exceed 6 months unless exceptional (e.g. maternity cover), with a management review at 3 months. Pay is the full salary at the bottom point of the higher graded post; retrospective requests or backdating are not allowed. (Section 4.3.2)",
+   "answer": "An acting-up allowance is payable when an employee takes on 100% of the duties and responsibilities of a higher graded post for at least 4 weeks (Section 4.3.2). Acting-up is temporary and will not exceed 6 months, unless there are exceptional circumstances like maternity cover (Section 4.3.2). The employee receives the full salary appropriate to the bottom point of the higher graded post (Section 4.3.2).",
+   "gen_seconds": 0.6600327491760254,
+   "gen_in": 1172,
+   "gen_out": 98,
+   "gen_cost": 0.0001564,
+   "correctness": 4,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies the conditions, maximum duration, exception, and pay rate, citing Section 4.3.2. However, it misses the details about the mandatory management review at 3 months and the prohibition of retrospective requests or backdating.",
+   "overall": 87.5,
+   "judge_seconds": 1.2848541736602783,
+   "judge_cost": 0.0003627,
+   "retrieve_seconds": 2.0283024311065674,
+   "latency": 2.6883351802825928,
+   "sections_retrieved": [
+    "4.3.2"
+   ],
+   "pages_retrieved": [
+    25,
+    26
+   ]
+  },
+  {
+   "n": 24,
+   "question": "How many steps are there in each salary band, and what is required to progress to steps 7 to 10?",
+   "expected": "There are 10 steps in each salary band for each grade. Increases to steps 7, 8, 9 and 10 require at least 2 years with GESCI for each step. (Sections 4.2 and 4.2.1)",
+   "answer": "There are 10 steps in each salary band for each grade (Section 4.2). To progress to steps 7, 8, 9, and 10, it requires at least 2 years with GESCI for each step (Section 4.2.1).",
+   "gen_seconds": 0.5383412837982178,
+   "gen_in": 810,
+   "gen_out": 60,
+   "gen_cost": 0.000105,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing all necessary conditions, and correctly cites both Sections 4.2 and 4.2.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.2841947078704834,
+   "judge_cost": 0.00029489999999999996,
+   "retrieve_seconds": 0.6457154750823975,
+   "latency": 1.1840567588806152,
+   "sections_retrieved": [
+    "4.2",
+    "4.2.1"
+   ],
+   "pages_retrieved": [
+    23,
+    24
+   ]
+  },
+  {
+   "n": 25,
+   "question": "According to Table 1, what qualifications and years of experience are required for a Programme Manager, and how does this differ from a Director of Programmes?",
+   "expected": "Programme Manager: Advanced university degree (Masters or higher), 7 years minimum relevant experience and 4 years management experience. Director of Programmes: Masters or higher, 10 years relevant experience and 5 years management experience. (Table 1, Section 4.2)",
+   "answer": "A Programme Manager requires an advanced university degree (Masters or higher), a minimum of 7 years of relevant experience, and 4 years of management experience (Section 4.2). In contrast, a Director of Programmes requires the same advanced university degree, but a higher minimum of 10 years of relevant experience and 5 years of management experience (Section 4.2).",
+   "gen_seconds": 0.8433618545532227,
+   "gen_in": 785,
+   "gen_out": 77,
+   "gen_cost": 0.0001093,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately identifies all qualifications and experience requirements for both roles and cites Section 4.2.",
+   "overall": 100.0,
+   "judge_seconds": 1.239650011062622,
+   "judge_cost": 0.0002715,
+   "retrieve_seconds": 1.282665729522705,
+   "latency": 2.1260275840759277,
+   "sections_retrieved": [
+    "3.3",
+    "3.3.1",
+    "4.2"
+   ],
+   "pages_retrieved": [
+    18,
+    23
+   ]
+  },
+  {
+   "n": 26,
+   "question": "According to Table 1, which roles require only a university degree, and is any management experience required for them? What about a JPO?",
+   "expected": "Project Officer/Analyst and Assistant Project Officer require a university degree with 5 years' relevant experience each, and no management experience is listed. A JPO requires a Masters or higher with 1 year relevant experience and also no management experience listed. (Table 1, Section 4.2)",
+   "answer": "According to Table 1, the roles that require only a university degree are the Project Officer/Analyst and the Assistant Project Officer, and neither requires any management experience. In contrast, a JPO requires an advanced university degree (Masters or higher), 1 year of minimum relevant experience, and no management experience (Section 4.2).",
+   "gen_seconds": 0.6198508739471436,
+   "gen_in": 761,
+   "gen_out": 69,
+   "gen_cost": 0.00010370000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers all parts of the question, including the roles requiring only a university degree, the management experience requirements, and the JPO requirements. It correctly cites Section 4.2.",
+   "overall": 100.0,
+   "judge_seconds": 1.5280332565307617,
+   "judge_cost": 0.0003178,
+   "retrieve_seconds": 0.6208808422088623,
+   "latency": 1.2407317161560059,
+   "sections_retrieved": [
+    "3.2",
+    "4.2"
+   ],
+   "pages_retrieved": [
+    17,
+    23
+   ]
+  },
+  {
+   "n": 27,
+   "question": "What are the normal working hours and the official number of working hours per week at GESCI?",
+   "expected": "Normal working hours are 9:00 am to 5:30 pm, Monday to Friday, with one hour for lunch. The official working week is 40 hours. (Section 5.1)",
+   "answer": "The normal working hours are from 9.00 am to 5:30 pm, Monday to Friday, with one hour for lunch (Section 5.1). The official working hours for all GESCI staff total 40 hours in a week (Section 5.1).",
+   "gen_seconds": 0.5635271072387695,
+   "gen_in": 627,
+   "gen_out": 60,
+   "gen_cost": 8.67e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately details the normal working hours, lunch break, and total weekly hours, while correctly citing Section 5.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.7392868995666504,
+   "judge_cost": 0.0002748,
+   "retrieve_seconds": 1.2607066631317139,
+   "latency": 1.8242337703704834,
+   "sections_retrieved": [
+    "5",
+    "5.1"
+   ],
+   "pages_retrieved": [
+    32
+   ]
+  },
+  {
+   "n": 28,
+   "question": "Within how many days must a staff member account for a travel advance, and what happens to advances that remain unreconciled?",
+   "expected": "The staff member must account for the advance within seven (7) days of returning from the trip by submitting itemized receipts/vouchers. Advances unreconciled for more than 30 days are recovered through the payroll system. (Section 6.2.1)",
+   "answer": "A staff member must account for a travel advance within seven (7) days following the date of return from the trip (Section 6.2.1). All outstanding un-reconciled travel advances for more than 30 days will be recovered through the payroll system (Section 6.2.1).",
+   "gen_seconds": 0.5627391338348389,
+   "gen_in": 588,
+   "gen_out": 64,
+   "gen_cost": 8.44e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response provides exact figures and rules matching the expected answer and correctly cites Section 6.2.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.5644481182098389,
+   "judge_cost": 0.0002708,
+   "retrieve_seconds": 0.6493082046508789,
+   "latency": 1.2120473384857178,
+   "sections_retrieved": [
+    "6",
+    "6.1",
+    "6.2",
+    "6.2.1",
+    "6.2.4"
+   ],
+   "pages_retrieved": [
+    40,
+    42
+   ]
+  },
+  {
+   "n": 29,
+   "question": "By when must the difference between actual accommodation cost and the per diem accommodation maximum be returned?",
+   "expected": "Any difference must be returned to the Finance and Administration Manager within 10 days of the end of travel. (Section 6.2.3)",
+   "answer": "The difference between actual accommodation costs and the maximum provided for in the per diem rate must be returned to the Finance and Administration Manager within 10 days of the end of travel (Section 6.2.3).",
+   "gen_seconds": 0.5862953662872314,
+   "gen_in": 695,
+   "gen_out": 44,
+   "gen_cost": 8.709999999999999e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is accurate, includes the correct timeframe and recipient, cites Section 6.2.3, and is concise.",
+   "overall": 100.0,
+   "judge_seconds": 1.3802368640899658,
+   "judge_cost": 0.000263,
+   "retrieve_seconds": 0.647615909576416,
+   "latency": 1.2339112758636475,
+   "sections_retrieved": [
+    "6",
+    "6.1",
+    "6.2",
+    "6.2.1",
+    "6.2.3"
+   ],
+   "pages_retrieved": [
+    40,
+    41
+   ]
+  },
+  {
+   "n": 30,
+   "question": "At what departure and arrival times does a traveler become entitled to a full day's meals per diem on the first and last day of a trip?",
+   "expected": "Departure from home at 6 AM or earlier on the first day, and arrival at home at 7 PM or later on the last day, entitle the traveler to a full day's meals per diem. (Section 6.2.3)",
+   "answer": "A traveler is entitled to a full day's meals per diem for departing from home at 6 AM or earlier on the first day of the trip, and for arriving at home at 7 PM or later on the last day of the trip (Section 6.2.3).",
+   "gen_seconds": 0.5799639225006104,
+   "gen_in": 1029,
+   "gen_out": 58,
+   "gen_cost": 0.0001261,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response provides the exact departure and arrival times required for a full day's per diem and correctly cites Section 6.2.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.8758265972137451,
+   "judge_cost": 0.00028680000000000003,
+   "retrieve_seconds": 0.6758987903594971,
+   "latency": 1.2558627128601074,
+   "sections_retrieved": [
+    "6.2.3"
+   ],
+   "pages_retrieved": [
+    40,
+    41
+   ]
+  },
+  {
+   "n": 31,
+   "question": "Above what amount may GESCI reject reimbursement of unsupported expenditure, and in what currency is it stated?",
+   "expected": "GESCI reserves the right to reject reimbursement of any unsupported expenditure over EUR 25 (stated in euros, although the organization is Kenya-based). (Section 6.2.4)",
+   "answer": "GESCI reserves the right to reject reimbursement for any unsupported expenditures over \u20ac25 (Section 6.2.4). The amount is stated in Euros (\u20ac).",
+   "gen_seconds": 0.5728981494903564,
+   "gen_in": 907,
+   "gen_out": 33,
+   "gen_cost": 0.0001039,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately identifies the threshold amount (\u20ac25) and the currency (Euros), matching the facts and citing Section 6.2.4 correctly and concisely.",
+   "overall": 100.0,
+   "judge_seconds": 1.2933893203735352,
+   "judge_cost": 0.0002852,
+   "retrieve_seconds": 0.6465294361114502,
+   "latency": 1.2194275856018066,
+   "sections_retrieved": [
+    "6.2.4"
+   ],
+   "pages_retrieved": [
+    41,
+    42
+   ]
+  },
+  {
+   "n": 32,
+   "question": "Is laundry reimbursable on a five-day business trip?",
+   "expected": "No. Laundry expenses for trips of less than one week are not reimbursable. (Section 6.2.4)",
+   "answer": "No, laundry expenses for trips less than one week are not reimbursable (Section 6.2.4).",
+   "gen_seconds": 0.5892055034637451,
+   "gen_in": 910,
+   "gen_out": 24,
+   "gen_cost": 0.00010059999999999999,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is fully accurate, includes the exact citation from Section 6.2.4, and is direct and concise.",
+   "overall": 100.0,
+   "judge_seconds": 1.73012375831604,
+   "judge_cost": 0.000254,
+   "retrieve_seconds": 0.6511414051055908,
+   "latency": 1.240346908569336,
+   "sections_retrieved": [
+    "6.2.4",
+    "6.2.5",
+    "6.3",
+    "6.3.1",
+    "6.3.2"
+   ],
+   "pages_retrieved": [
+    41,
+    43
+   ]
+  },
+  {
+   "n": 33,
+   "question": "Can a staff member keep frequent flier benefits from official travel, and can they accept a gift voucher?",
+   "expected": "Frequent flier benefits may be retained by the staff member. Gifts of modest value (e.g. diaries, pens) may be accepted, but cash, gift cheques or vouchers exchangeable for cash may not be accepted regardless of the amount. (Section 2.2.2(a))",
+   "answer": "Yes, individual GESCI staff members may retain benefits under frequent flier schemes in recognition of the disruption official travel causes to personal and family life (Section 2.2.2). However, staff members may not accept cash, gift cheques, or any vouchers that may be exchanged for cash, regardless of the amount (Section 2.2.2).",
+   "gen_seconds": 0.7330405712127686,
+   "gen_in": 1189,
+   "gen_out": 72,
+   "gen_cost": 0.0001477,
+   "correctness": 5,
+   "citation": 3,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question regarding frequent flier benefits and gift vouchers. However, it cites parent Section 2.2.2 rather than the specific subsection 2.2.2(a).",
+   "overall": 85.0,
+   "judge_seconds": 1.2888712882995605,
+   "judge_cost": 0.0003285,
+   "retrieve_seconds": 0.656836986541748,
+   "latency": 1.3898775577545166,
+   "sections_retrieved": [
+    "2.2.2"
+   ],
+   "pages_retrieved": [
+    8,
+    9
+   ]
+  },
+  {
+   "n": 34,
+   "question": "May a GESCI staff member do paid consultancy work on weekends or while on leave?",
+   "expected": "No. Staff are not allowed to undertake paid consultancies or any other paid employment during their employment, including evenings, weekends or while on leave, unless the CEO has expressly authorized outside employment. Payments made in appreciation of work done must be declared and revert to GESCI. (Sections 2.2.1 and 2.2.2)",
+   "answer": "No, GESCI staff members are not allowed to undertake paid consultancies or any other form of paid employment during the course of their employment, including during evenings, weekends, or while on leave (Section 2.2.2).",
+   "gen_seconds": 0.6242315769195557,
+   "gen_in": 907,
+   "gen_out": 47,
+   "gen_cost": 0.0001095,
+   "correctness": 4,
+   "citation": 4,
+   "conciseness": 5,
+   "justification": "The response correctly answers the question but omits the exception regarding express authorization by the CEO and the rule on payments reverting to GESCI. It cites Section 2.2.2 but misses citing Section 2.2.1.",
+   "overall": 80.0,
+   "judge_seconds": 1.5770175457000732,
+   "judge_cost": 0.0003303,
+   "retrieve_seconds": 0.6503427028656006,
+   "latency": 1.2745742797851562,
+   "sections_retrieved": [
+    "2.2.2",
+    "5.3.5"
+   ],
+   "pages_retrieved": [
+    8,
+    38
+   ]
+  },
+  {
+   "n": 35,
+   "question": "Can GESCI employ the brother of an existing staff member? What about the spouse of a staff member?",
+   "expected": "A brother (or father, mother, son, daughter, sister) of an existing staff member is ineligible for employment. A spouse or domestic partner may be appointed if fully qualified, without preference, and not in a post superior or subordinate in the line of authority to the staff member. (Section 3.4.3)",
+   "answer": "No, a brother of an existing staff member is ineligible for employment by GESCI (Section 3.4.3). However, the spouse or domestic partner of a staff member may be appointed provided they are fully qualified for the post, receive no preference due to the relationship, and are not assigned to a post superior or subordinate in the line of authority to their partner (Section 3.4.3).",
+   "gen_seconds": 0.8071703910827637,
+   "gen_in": 790,
+   "gen_out": 83,
+   "gen_cost": 0.0001122,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately and fully answers both parts of the question according to the policy manual and correctly cites Section 3.4.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.3017547130584717,
+   "judge_cost": 0.00029110000000000003,
+   "retrieve_seconds": 0.634570837020874,
+   "latency": 1.4417412281036377,
+   "sections_retrieved": [
+    "2.2.1",
+    "3.4.3"
+   ],
+   "pages_retrieved": [
+    8,
+    20
+   ]
+  },
+  {
+   "n": 36,
+   "question": "How many candidates are normally shortlisted, and how many are invited to face-to-face or online interviews?",
+   "expected": "The short-list is normally 5 to 10 candidates. Face-to-face or online interviews are held for the top 3 candidates after the initial telephone/electronic interviews. (Section 3.3.3)",
+   "answer": "The short-list will normally be between 5 and 10 candidates, and face-to-face or online interviews are held for the top 3 candidates after initial interviews where possible (Section 3.3.3).",
+   "gen_seconds": 0.5873322486877441,
+   "gen_in": 622,
+   "gen_out": 47,
+   "gen_cost": 8.1e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, matching the numbers in the expected answer, and correctly cites Section 3.3.3.",
+   "overall": 100.0,
+   "judge_seconds": 1.73720121383667,
+   "judge_cost": 0.0002799,
+   "retrieve_seconds": 0.6611368656158447,
+   "latency": 1.2484691143035889,
+   "sections_retrieved": [
+    "3.3.2",
+    "3.3.3"
+   ],
+   "pages_retrieved": [
+    18,
+    19
+   ]
+  },
+  {
+   "n": 37,
+   "question": "Who signs the Letter of Appointment for the CEO, and who signs for other staff?",
+   "expected": "The CEO's Letter of Appointment is signed by the Chair of the Board or another designated Board member. For other staff, the Letter of Appointment/Contract of Employment is signed by the CEO. (Section 3.4.1)",
+   "answer": "The Letter of Appointment for the Chief Executive Officer is signed by the Chair of the Board or another designated Board member, while the Letter of Appointment and/or Contract of Employment for other staff is signed by the CEO (Section 3.4.1).",
+   "gen_seconds": 0.5518314838409424,
+   "gen_in": 866,
+   "gen_out": 51,
+   "gen_cost": 0.00010700000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question with correct details and cites the correct section (Section 3.4.1) directly and concisely.",
+   "overall": 100.0,
+   "judge_seconds": 29.600463151931763,
+   "judge_cost": 0.0002824,
+   "retrieve_seconds": 1.2982120513916016,
+   "latency": 1.850043535232544,
+   "sections_retrieved": [
+    "1",
+    "3.4",
+    "3.4.1",
+    "3.4.2"
+   ],
+   "pages_retrieved": [
+    4,
+    20
+   ]
+  },
+  {
+   "n": 38,
+   "question": "Within how many days must a staff member appeal a disciplinary decision to the CEO, and then to the Board? How does this compare to the grievance procedure time limits?",
+   "expected": "Appeals to the CEO must be made within 7 days of receiving notification of the decision, and a further appeal to the Board within 7 days of the CEO's decision (the Board's decision is final). The grievance procedure uses 30 days (manager resolution, escalation to HR Manager, and decisions on complaints). (Sections 9.1.1 and 9.3.1)",
+   "answer": "A staff member must appeal a disciplinary decision to the CEO within 7 days of receiving notification of the decision, and further appeal to the Board within 7 days of receiving notification of the CEO's decision (Section 9.3.1). In contrast, the grievance procedure generally allows 30 days for managers, HR managers, or senior managers/CEO to resolve issues or for staff to escalate written complaints (Section 9.1.1).",
+   "gen_seconds": 0.8381316661834717,
+   "gen_in": 1125,
+   "gen_out": 92,
+   "gen_cost": 0.00014930000000000002,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing exact timelines for disciplinary appeals and comparing them to the grievance procedure. Both relevant sections (9.3.1 and 9.1.1) are correctly cited.",
+   "overall": 100.0,
+   "judge_seconds": 1.1612133979797363,
+   "judge_cost": 0.0003472,
+   "retrieve_seconds": 1.8104214668273926,
+   "latency": 2.6485531330108643,
+   "sections_retrieved": [
+    "9.1.1",
+    "9.3",
+    "9.3.1"
+   ],
+   "pages_retrieved": [
+    59,
+    61
+   ]
+  },
+  {
+   "n": 39,
+   "question": "To whom should a grievance against the CEO be submitted, and how quickly must a decision be made?",
+   "expected": "A written complaint against the CEO is submitted to the Chairman of the Board, who must render a decision expeditiously and in any event within 30 days of receiving the complaint. (Section 9.1.1)",
+   "answer": "A grievance against the CEO should be submitted in writing to the Chairman of the Board (Section 9.1.1). The Chairman must render a decision expeditiously and within 30 days of receiving the complaint (Section 9.1.1).",
+   "gen_seconds": 0.6991245746612549,
+   "gen_in": 802,
+   "gen_out": 52,
+   "gen_cost": 0.000101,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, providing the correct recipient and timeframe. It also correctly cites Section 9.1.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.0881423950195312,
+   "judge_cost": 0.0002802,
+   "retrieve_seconds": 0.6539733409881592,
+   "latency": 1.353097915649414,
+   "sections_retrieved": [
+    "9.1",
+    "9.1.1"
+   ],
+   "pages_retrieved": [
+    59
+   ]
+  },
+  {
+   "n": 40,
+   "question": "How long is a final warning kept on a staff member's personal file, and after how long can prior warnings be expunged?",
+   "expected": "A final warning letter is kept in the personal file for six months. A staff member who completes twelve months of service clean of any disciplinary warning is entitled to have all prior warnings (verbal or written) expunged. A staff member with three or more total warnings (or repeating a major offence within one year) is liable to summary dismissal. (Sections 9.3.4 and 9.5)",
+   "answer": "A final warning letter will be kept in the staff member's personal file for six months (Section 9.3.4). The provided manual passages do not state an amount of time after which prior warnings can be expunged, though they do note that a final warning letter is kept for six months and that repeating a major offence or accumulating three or more warnings within a one-year period makes the staff member liable to summary dismissal (Section 9.3.4).",
+   "gen_seconds": 0.8851943016052246,
+   "gen_in": 783,
+   "gen_out": 97,
+   "gen_cost": 0.00011710000000000003,
+   "correctness": 3,
+   "citation": 3,
+   "conciseness": 3,
+   "justification": "The response correctly identifies that a final warning is kept for six months, but incorrectly claims the manual does not state when prior warnings can be expunged (missing the 12 months requirement from Section 9.5). It also failed to cite Section 9.5.",
+   "overall": 50.0,
+   "judge_seconds": 1.2412910461425781,
+   "judge_cost": 0.000375,
+   "retrieve_seconds": 0.6403143405914307,
+   "latency": 1.5255086421966553,
+   "sections_retrieved": [
+    "9.3.3",
+    "9.3.4"
+   ],
+   "pages_retrieved": [
+    62
+   ]
+  },
+  {
+   "n": 41,
+   "question": "What is the maximum duration of suspension with pay during an investigation and suspension without pay as a disciplinary measure?",
+   "expected": "Suspension with pay during an investigation should not normally exceed 3 months unless circumstances justify longer (e.g. law enforcement involvement). Suspension without pay (for misconduct other than gross misconduct) shall not exceed 3 months. Administrative leave should also not exceed three months where practicable. (Section 9.3.5)",
+   "answer": "For suspension with pay to facilitate an investigation, the period shall not normally exceed 3 months unless circumstances justify a longer period (Section 9.3.5). For suspension without pay as a disciplinary measure, it shall not be imposed for a period exceeding 3 months (Section 9.3.5).",
+   "gen_seconds": 0.7268326282501221,
+   "gen_in": 1009,
+   "gen_out": 63,
+   "gen_cost": 0.0001261,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question regarding suspension duration with and without pay, and correctly cites Section 9.3.5.",
+   "overall": 100.0,
+   "judge_seconds": 1.2266042232513428,
+   "judge_cost": 0.000287,
+   "retrieve_seconds": 0.6269142627716064,
+   "latency": 1.3537468910217285,
+   "sections_retrieved": [
+    "9.3.5"
+   ],
+   "pages_retrieved": [
+    63,
+    64
+   ]
+  },
+  {
+   "n": 42,
+   "question": "After how many days of unexcused absence is a post considered abandoned, and how does this differ from the misconduct rule on absence?",
+   "expected": "Abandonment of post occurs when the staff member is unavailable for duty without an acceptable excuse for a total of 20 working days in any one year (Section 10.4). By contrast, absence without permission or lawful reason for three consecutive days is classed as misconduct (Section 9.4 Offences).",
+   "answer": "The provided manual sections do not state after how many days of unexcused absence a post is considered abandoned. However, regarding the misconduct rule on absence, it specifies that absence from work without permission or lawful reason for three consecutive days is considered misconduct that can result in consequences ranging from a written warning to termination or dismissal (Section 9.3.6).",
+   "gen_seconds": 0.7711966037750244,
+   "gen_in": 888,
+   "gen_out": 72,
+   "gen_cost": 0.00011760000000000001,
+   "correctness": 2,
+   "citation": 2,
+   "conciseness": 3,
+   "justification": "The response incorrectly states that the manual does not specify the days for abandonment of post (missing the 20 working days rule from Section 10.4). It also cited Section 9.3.6 instead of Section 9.4 for misconduct.",
+   "overall": 30.0,
+   "judge_seconds": 1.4537477493286133,
+   "judge_cost": 0.0003537,
+   "retrieve_seconds": 0.6348733901977539,
+   "latency": 1.4060699939727783,
+   "sections_retrieved": [
+    "5",
+    "9.3.6"
+   ],
+   "pages_retrieved": [
+    32,
+    65
+   ]
+  },
+  {
+   "n": 43,
+   "question": "What severance and notice does GESCI provide on redundancy?",
+   "expected": "One month's written notice giving reasons (or a payment equal to one month's salary in lieu, not counted as severance). Severance consists of all outstanding salary, pro rata pay for accrued untaken leave, and severance pay of fifteen days' pay for each completed year of service. The decision is made by the CEO with the concurrence of the Board. (Section 10.5.1)",
+   "answer": "For redundancy, staff members receive one month\u2019s written notice or, in lieu of notice, a payment equal to one month's salary (Section 10). They are also entitled to severance pay at the rate of fifteen days\u2019 pay for each completed year of service, along with all outstanding salary and pro rata salary for accrued but untaken leave days (Section 10).",
+   "gen_seconds": 0.6678977012634277,
+   "gen_in": 945,
+   "gen_out": 78,
+   "gen_cost": 0.0001257,
+   "correctness": 4,
+   "citation": 3,
+   "conciseness": 4,
+   "justification": "The response includes the correct details regarding notice and severance components, but omits that the redundancy decision is made by the CEO with Board concurrence. The citation provided is generic (Section 10) rather than the specific expected subsection (Section 10.5.1).",
+   "overall": 67.5,
+   "judge_seconds": 1.9828953742980957,
+   "judge_cost": 0.0003617,
+   "retrieve_seconds": 0.6334969997406006,
+   "latency": 1.3013947010040283,
+   "sections_retrieved": [
+    "10"
+   ],
+   "pages_retrieved": [
+    70,
+    71
+   ]
+  },
+  {
+   "n": 44,
+   "question": "Is a staff member dismissed for unsatisfactory performance entitled to notice and severance pay?",
+   "expected": "They receive one month's written notice (or one month's salary in lieu), but are not entitled to severance pay. They still receive payment for accrued unused leave and accrued pay for time already worked. (Section 10.5.2)",
+   "answer": "A staff member dismissed for unsatisfactory performance will receive one month\u2019s written notice (or a payment of one month's salary in lieu of notice), but they are not entitled to severance payments (Section 10). They will, however, receive payments for accrued unused leave and accrued pay for time already worked (Section 10).",
+   "gen_seconds": 0.7368085384368896,
+   "gen_in": 694,
+   "gen_out": 68,
+   "gen_cost": 9.66e-05,
+   "correctness": 5,
+   "citation": 3,
+   "conciseness": 5,
+   "justification": "The response accurately covers all facts regarding notice, severance pay, accrued leave, and pay for time worked. However, it cites parent Section 10 instead of the specific Section 10.5.2.",
+   "overall": 85.0,
+   "judge_seconds": 1.179697036743164,
+   "judge_cost": 0.00032060000000000004,
+   "retrieve_seconds": 0.6395950317382812,
+   "latency": 1.376403570175171,
+   "sections_retrieved": [
+    "10",
+    "7.2"
+   ],
+   "pages_retrieved": [
+    47,
+    71
+   ]
+  },
+  {
+   "n": 45,
+   "question": "What entitlements does a summarily dismissed staff member lose?",
+   "expected": "They are not entitled to pay in lieu of notice nor to severance pay. (Section 9.4.1)",
+   "answer": "Staff members who are subject to summary dismissal are not entitled to pay in lieu of notice nor are they entitled to severance pay (Section 9.4.1).",
+   "gen_seconds": 0.5269358158111572,
+   "gen_in": 607,
+   "gen_out": 33,
+   "gen_cost": 7.390000000000001e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response perfectly matches the expected answer regarding loss of pay in lieu of notice and severance pay, and accurately cites Section 9.4.1.",
+   "overall": 100.0,
+   "judge_seconds": 1.3540775775909424,
+   "judge_cost": 0.000268,
+   "retrieve_seconds": 0.6349363327026367,
+   "latency": 1.161872148513794,
+   "sections_retrieved": [
+    "10.5.4",
+    "10.5.5",
+    "9.4.1",
+    "9.5",
+    "9.6"
+   ],
+   "pages_retrieved": [
+    67,
+    71
+   ]
+  },
+  {
+   "n": 46,
+   "question": "How much accrued annual leave can be paid out in commutation when a staff member leaves, and how does this relate to leave taken during the notice period?",
+   "expected": "Accrued leave is commuted up to a maximum of 10 working days, based on gross salary alone. Separately, accrued leave is not automatically used to serve the notice period, though a staff member may be required to take approved outstanding leave during notice, and where payment in lieu of notice is given GESCI pays outstanding accrued unused leave. (Sections 5.2.8 and 10.7)",
+   "answer": "Upon separation from service, a staff member may be paid in commutation of accrued annual leave up to a maximum of 10 working days based on gross salary alone (Section 10.7). During the notice period, annual leave will only be granted for brief periods, and staff may be required to take outstanding leave during notice, though accrued leave shall not automatically be used to serve the notice period (Section 5.2.8 and Section 10.6(i)).",
+   "gen_seconds": 0.8787813186645508,
+   "gen_in": 927,
+   "gen_out": 98,
+   "gen_cost": 0.0001319,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately covers the 10-day maximum commutation limit based on gross salary and correctly details the rules regarding leave during the notice period. It properly cites Sections 10.7 and 5.2.8 as expected.",
+   "overall": 100.0,
+   "judge_seconds": 1.3483190536499023,
+   "judge_cost": 0.00035679999999999994,
+   "retrieve_seconds": 0.6493852138519287,
+   "latency": 1.5281665325164795,
+   "sections_retrieved": [
+    "10.6",
+    "10.7",
+    "5.2.8"
+   ],
+   "pages_retrieved": [
+    34,
+    72
+   ]
+  },
+  {
+   "n": 47,
+   "question": "At what age does retirement occur, and what is the upper age limit for appointment?",
+   "expected": "Employment ends at the end of the month in which the staff member's 65th birthday falls. Persons younger than 18 or older than 65 may not be appointed. (Sections 10.3 and 3.4.3)",
+   "answer": "Employment ends at the end of the month in which a staff member's 65th birthday falls (Section 10.3), and persons older than 65 years old may not be appointed as staff members (Section 3.4.3).",
+   "gen_seconds": 0.5108428001403809,
+   "gen_in": 969,
+   "gen_out": 54,
+   "gen_cost": 0.0001185,
+   "correctness": 4,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies the retirement age rule (Section 10.3) and the upper age limit for appointment (Section 3.4.3), citing both correct sections. It omits the lower age limit of 18, but the question specifically asked for the upper age limit.",
+   "overall": 87.5,
+   "judge_seconds": 1.260523796081543,
+   "judge_cost": 0.0003601,
+   "retrieve_seconds": 1.789231538772583,
+   "latency": 2.300074338912964,
+   "sections_retrieved": [
+    "10",
+    "3.4.3"
+   ],
+   "pages_retrieved": [
+    20,
+    69
+   ]
+  },
+  {
+   "n": 48,
+   "question": "What are an employer's OSHA reporting obligations after a workplace accident that causes a death versus non-fatal injuries?",
+   "expected": "For a death: inform the area occupational safety and health officer within twenty-four hours and send a written notice in the prescribed form within seven days. For non-fatal injuries: send a written notice within seven days. (Section 8.2)",
+   "answer": "For a workplace accident causing a person's death, the employer must inform the area occupational safety and health officer within 24 hours and send a written notice in the prescribed form within seven days (Section 8.1.2). For a workplace accident causing non-fatal injuries, the employer must send a written notice in the prescribed form to the area occupational safety and health officer within seven days of the occurrence (Section 8.1.2).",
+   "gen_seconds": 0.7325985431671143,
+   "gen_in": 991,
+   "gen_out": 92,
+   "gen_cost": 0.0001359,
+   "correctness": 5,
+   "citation": 3,
+   "conciseness": 5,
+   "justification": "The response accurately details the reporting requirements for both fatal and non-fatal workplace accidents. However, it cites Section 8.1.2 instead of the expected Section 8.2.",
+   "overall": 85.0,
+   "judge_seconds": 1.439117670059204,
+   "judge_cost": 0.00031739999999999996,
+   "retrieve_seconds": 0.6150357723236084,
+   "latency": 1.3476343154907227,
+   "sections_retrieved": [
+    "8.1.2"
+   ],
+   "pages_retrieved": [
+    51,
+    53
+   ]
+  },
+  {
+   "n": 49,
+   "question": "How far from entrances must staff smoke, and how much off-screen work is required for continuous screen users?",
+   "expected": "Smoking is prohibited inside offices and must be at least 3 metres from door entrances and windows. Staff working continuously on-screen should spend at least 10 minutes in each 60 minutes on off-screen work, which does not constitute a break. (Section 8.3)",
+   "answer": "Staff must smoke outside buildings at least 3 metres away from door entrances and windows (Section 8.3). Staff working continuously on-screen should alternate tasks so that at least 10 minutes during each 60 minutes is spent on off-screen work away from the screen (Section 8.3).",
+   "gen_seconds": 0.5070381164550781,
+   "gen_in": 874,
+   "gen_out": 64,
+   "gen_cost": 0.000113,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately answers both parts of the question, including the 3-metre rule and the 10-minute off-screen work requirement, while citing Section 8.3.",
+   "overall": 100.0,
+   "judge_seconds": 2.768754005432129,
+   "judge_cost": 0.0003111,
+   "retrieve_seconds": 0.6213905811309814,
+   "latency": 1.1284286975860596,
+   "sections_retrieved": [
+    "8.3",
+    "8.4.3",
+    "8.4.4",
+    "8.5"
+   ],
+   "pages_retrieved": [
+    53,
+    56
+   ]
+  },
+  {
+   "n": 50,
+   "question": "Under section 11.1, from whom may a departing employee purchase their equipment at residual value?",
+   "expected": "The text says 'Gaskin', which appears to be a drafting error since the manual elsewhere says equipment may be purchased from GESCI at an agreed residual value (Sections 10.7 and 11.3.3). A good answer should flag the inconsistency and not invent a company name. (Section 11.1)",
+   "answer": "The provided context passages do not contain section 11.1, so they do not state from whom an employee may purchase equipment under that section. However, the manual states that departing staff may purchase ICT equipment from GESCI at an agreed residual value, at the discretion of GESCI (Sections 10.6, 10.7).",
+   "gen_seconds": 0.5762529373168945,
+   "gen_in": 860,
+   "gen_out": 71,
+   "gen_cost": 0.0001144,
+   "correctness": 3,
+   "citation": 1,
+   "conciseness": 4,
+   "justification": "The response missed section 11.1 in its context and failed to identify the specific drafting error ('Gaskin') noted in the expected answer. It also failed to cite section 11.1 or 11.3.3.",
+   "overall": 40.0,
+   "judge_seconds": 1.1480019092559814,
+   "judge_cost": 0.00034589999999999995,
+   "retrieve_seconds": 0.6236262321472168,
+   "latency": 1.1998791694641113,
+   "sections_retrieved": [
+    "10.6",
+    "10.7"
+   ],
+   "pages_retrieved": [
+    72,
+    74
+   ]
+  },
+  {
+   "n": 51,
+   "question": "What procedure does section 9.3.6 on summary dismissal say applies to a charge of gross misconduct, and which sub-section does it reference?",
+   "expected": "It says the procedure is similar to that described in sub-section 9.2.4, except that the staff member may be summarily dismissed instead of receiving a final written warning. Note that no sub-section 9.2.4 exists in the manual (the final warning procedure is in 9.3.4), so the cross-reference appears to be erroneous. (Section 9.3.6)",
+   "answer": "A staff member committing gross misconduct is liable to immediate (summary) dismissal even for a first offence by the CEO or the Board (Section 9.3.6). The manual text does not provide a specific sub-section citation for this rule, though it lists the specific gross misconduct offences under sub-sections (i) through (xix).",
+   "gen_seconds": 0.9429976940155029,
+   "gen_in": 1299,
+   "gen_out": 70,
+   "gen_cost": 0.00015790000000000002,
+   "correctness": 2,
+   "citation": 5,
+   "conciseness": 3,
+   "justification": "The response failed to answer the specific question about which sub-section section 9.3.6 references (sub-section 9.2.4) and missed describing the procedure mentioned in the text (that it is similar to the warning procedure). It correctly cited Section 9.3.6.",
+   "overall": 52.5,
+   "judge_seconds": 1.6667835712432861,
+   "judge_cost": 0.000384,
+   "retrieve_seconds": 0.6854677200317383,
+   "latency": 1.6284654140472412,
+   "sections_retrieved": [
+    "9.3.6"
+   ],
+   "pages_retrieved": [
+    65,
+    66
+   ]
+  },
+  {
+   "n": 52,
+   "question": "What is the monthly basic salary for a Project Manager at GESCI?",
+   "expected": "Not specified in the document. The manual describes the salary structure (10 steps per grade) and Table 1 role requirements, but gives no salary amounts.",
+   "answer": "The manual does not state the specific monthly basic salary for a Project Manager; it only outlines the salary structure's grading, 10 steps per band, and the minimum academic and experience requirements for the role (Section 4.2). Salaries are determined and contracted in Kenyan shillings or US dollars and paid monthly in arrears (Section 4.3).",
+   "gen_seconds": 0.8191952705383301,
+   "gen_in": 709,
+   "gen_out": 72,
+   "gen_cost": 9.97e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 4,
+   "justification": "The response correctly identifies that the specific salary is not stated in the manual, aligning perfectly with the expected answer. It includes a small amount of extra context regarding payment currency and timing, but remains direct and accurate.",
+   "overall": 95.0,
+   "judge_seconds": 1.1479179859161377,
+   "judge_cost": 0.000313,
+   "retrieve_seconds": 0.6665747165679932,
+   "latency": 1.4857699871063232,
+   "sections_retrieved": [
+    "4.2",
+    "4.3"
+   ],
+   "pages_retrieved": [
+    23,
+    24
+   ]
+  },
+  {
+   "n": 53,
+   "question": "What does the acronym GESCI stand for?",
+   "expected": "Not specified in the document. The manual never expands the acronym.",
+   "answer": "The provided manual sections do not state what the acronym GESCI stands for. They only state GESCI's health and safety policy objectives (Section 8.1) and its policy regarding anonymous allegations (Section 9.7).",
+   "gen_seconds": 0.855168342590332,
+   "gen_in": 503,
+   "gen_out": 47,
+   "gen_cost": 6.910000000000001e-05,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response accurately states that the acronym GESCI is not expanded in the manual, matching the expected answer, while adding minor helpful context without being overly verbose.",
+   "overall": 100.0,
+   "judge_seconds": 2.3966686725616455,
+   "judge_cost": 0.0002708,
+   "retrieve_seconds": 0.6305806636810303,
+   "latency": 1.4857490062713623,
+   "sections_retrieved": [
+    "8.1",
+    "8.1.1",
+    "9.7"
+   ],
+   "pages_retrieved": [
+    49,
+    67
+   ]
+  },
+  {
+   "n": 54,
+   "question": "What is the per diem rate per night for Nairobi and the annual inpatient limit under GESCI's health insurance?",
+   "expected": "Neither is specified. The manual says per diem rates are made up of accommodation and meals portions that vary by city, and that staff should familiarize themselves with benefit limits, but gives no rates or limits.",
+   "answer": "The provided manual does not state the per diem rate per night for Nairobi or the specific monetary inpatient limits, though it does mention that GESCI's health insurance cover includes Inpatient, Outpatient, Maternity, Optical, and Dental benefits subject to specified prevailing limits (Section 4.4.2).",
+   "gen_seconds": 0.5886623859405518,
+   "gen_in": 919,
+   "gen_out": 61,
+   "gen_cost": 0.00011630000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response correctly identifies that neither detail is specified in the manual, matching the expected answer, and appropriately references Section 4.4.2.",
+   "overall": 100.0,
+   "judge_seconds": 1.144684076309204,
+   "judge_cost": 0.00028230000000000003,
+   "retrieve_seconds": 0.6273887157440186,
+   "latency": 1.2160511016845703,
+   "sections_retrieved": [
+    "4.4.2",
+    "4.4.3"
+   ],
+   "pages_retrieved": [
+    28
+   ]
+  },
+  {
+   "n": 55,
+   "question": "List every situation in the manual where a seven-day (7-day) period applies.",
+   "expected": "Examples: non-confirmation notice of 7 days (3.6.3); dismissal of staff on probation on seven days' written notice (9.3.5a); appeal of outside-work decisions to a Senior Manager/CEO within 7 days (2.2.2c); travel advance accounting within seven days (6.2.1); uncertified sick leave up to seven working days a year and minimum 7 days full pay and 7 days half pay (5.3.2); disciplinary appeals to CEO and to Board within 7 days (9.3.1, 9.3.4); notice of disciplinary measure within 7 days of investigation completion and recall to duty within 7 days if exonerated (9.3.5); OSHA written notice within seven days (8.2). Resignation on probation requires one week's notice (10.1).",
+   "answer": "A seven-day (7-day) period applies when a staff member's immediate Manager recommends ending employment through a written notice of non-confirmation of appointment or payment in lieu of notice (Section 3.6.3). The provided manual sections do not state any other situations where a 7-day period applies.",
+   "gen_seconds": 0.6059627532958984,
+   "gen_in": 619,
+   "gen_out": 66,
+   "gen_cost": 8.83e-05,
+   "correctness": 1,
+   "citation": 1,
+   "conciseness": 3,
+   "justification": "The response incorrectly claims that section 3.6.3 is the only situation where a 7-day period applies, missing numerous other policy sections mentioned in the expected answer (e.g., 9.3.5a, 2.2.2c, 6.2.1, 5.3.2, 9.3.1, 9.3.4, 8.2). Consequently, it also fails to cite the relevant sections for those missing situations.",
+   "overall": 10.0,
+   "judge_seconds": 1.728043794631958,
+   "judge_cost": 0.0005136,
+   "retrieve_seconds": 0.621150016784668,
+   "latency": 1.2271127700805664,
+   "sections_retrieved": [
+    "3.6.3",
+    "5.3.5"
+   ],
+   "pages_retrieved": [
+    21,
+    38
+   ]
+  },
+  {
+   "n": 56,
+   "question": "What must a staff member do if they wish to contest for a political post?",
+   "expected": "They must tender their resignation from the date of the intraparty nominations (applies to municipal, parliamentary and presidential posts). (Code of Conduct, Section 9)",
+   "answer": "The provided manual passages do not state what a staff member must do if they wish to contest for a political post. The text closest to staff departure and property return details certification of service and departure clearance procedures (Section 10.6, 10.7).",
+   "gen_seconds": 0.8268451690673828,
+   "gen_in": 1223,
+   "gen_out": 54,
+   "gen_cost": 0.0001439,
+   "correctness": 1,
+   "citation": 1,
+   "conciseness": 1,
+   "justification": "The response incorrectly claims the manual does not state what a staff member must do to contest for a political post, failing to mention the required resignation from intraparty nominations as specified in Code of Conduct, Section 9.",
+   "overall": 0.0,
+   "judge_seconds": 1.4094083309173584,
+   "judge_cost": 0.000311,
+   "retrieve_seconds": 0.6424551010131836,
+   "latency": 1.4693002700805664,
+   "sections_retrieved": [
+    "10.6",
+    "10.7"
+   ],
+   "pages_retrieved": [
+    72
+   ]
+  },
+  {
+   "n": 57,
+   "question": "If both spouses are GESCI staff members, what happens with benefits such as medical insurance and relocation?",
+   "expected": "Only one of the spouses is eligible for those benefits (including relocation, death and disability, medical insurance, home travel). They must choose who receives them and inform management in writing. (Section 4.4.6)",
+   "answer": "Where both spouses are GESCI staff members, only one staff member is eligible for benefits such as relocation, death and disability, medical insurance, and home travel (Section 4.4.6). The two staff members must choose who will receive the benefits and inform management in writing (Section 4.4.6).",
+   "gen_seconds": 0.5443799495697021,
+   "gen_in": 943,
+   "gen_out": 65,
+   "gen_cost": 0.00012030000000000001,
+   "correctness": 5,
+   "citation": 5,
+   "conciseness": 5,
+   "justification": "The response is accurate, complete, direct, and correctly cites Section 4.4.6 as expected.",
+   "overall": 100.0,
+   "judge_seconds": 1.7697980403900146,
+   "judge_cost": 0.00026660000000000003,
+   "retrieve_seconds": 0.6621015071868896,
+   "latency": 1.2064814567565918,
+   "sections_retrieved": [
+    "4.4.2",
+    "4.4.5",
+    "4.4.6"
+   ],
+   "pages_retrieved": [
+    28,
+    30
+   ]
+  }
+ ]
+}

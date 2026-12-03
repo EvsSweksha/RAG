@@ -1,0 +1,4 @@
+google-genai
+pinecone
+python-dotenv
+openpyxl
